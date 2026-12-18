@@ -1,6 +1,6 @@
 {
-  "seq": 66,
-  "updated": "2026-12-18T16:44:53",
+  "seq": 67,
+  "updated": "2026-12-18T16:45:27",
   "accounts": {
     "a11dfc4b188412b1e2717425": {
       "s": "active",
@@ -56,12 +56,6 @@
       "rs": 0,
       "ul": 1
     },
-    "8c87d3c7f29d0fc4289a0c7f": {
-      "s": "active",
-      "exp": "20991231",
-      "rs": 0,
-      "ul": 1
-    },
     "c588ca9df4fbfa8c2a796232": {
       "s": "rejected",
       "r": ""
@@ -75,7 +69,7 @@
       "r": ""
     }
   },
-  "signature": "25aa69e5722db7daf2a130bc9324ba88fe120e034c324c9831f4d2fc301d5b3e",
+  "signature": "8c3f327fb91d3a056125013987aecabe4390f8857cc26e0a0b4d4f59cb3a02df",
   "cfg": {
     "report_url": "https://script.google.com/macros/s/AKfycbzv7TtwLBOTEi2tsqJjYv8kdb4W-sRv09rzUVe3bUWpqMW1FEp3Bgq2GQGObS_JQvkt/exec"
   },
