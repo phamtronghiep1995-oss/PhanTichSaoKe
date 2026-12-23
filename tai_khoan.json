@@ -1,6 +1,6 @@
 {
-  "seq": 71,
-  "updated": "2026-12-23T16:52:11",
+  "seq": 72,
+  "updated": "2026-12-23T17:01:33",
   "accounts": {
     "a11dfc4b188412b1e2717425": {
       "s": "active",
@@ -39,7 +39,7 @@
       "ul": 0
     },
     "e3452d062472d7388dbb695f": {
-      "s": "active",
+      "s": "locked",
       "exp": "20270203",
       "rs": 0,
       "ul": 0
@@ -85,7 +85,7 @@
       "r": ""
     }
   },
-  "signature": "f57f037cc216e1b31973621ab69183defa27c26714a38f267400e5e7ef89953c",
+  "signature": "5fd0a60a00e015ab4e314f1df10d4808ff6223461437ae592b6b8c97fdbdc259",
   "cfg": {
     "report_url": "https://script.google.com/macros/s/AKfycbzv7TtwLBOTEi2tsqJjYv8kdb4W-sRv09rzUVe3bUWpqMW1FEp3Bgq2GQGObS_JQvkt/exec"
   },
